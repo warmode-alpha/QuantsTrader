@@ -34,7 +34,11 @@ def load_prices(tickers, start="2010-01-01", end=None):
     if cache.exists():
         return pd.read_csv(cache, index_col=0, parse_dates=True)
     try:
+        import logging
+
         import yfinance as yf
+
+        logging.getLogger("yfinance").setLevel(logging.CRITICAL)
 
         px = yf.download(tickers, start=start, end=end, auto_adjust=True,
                          progress=False)["Close"]
