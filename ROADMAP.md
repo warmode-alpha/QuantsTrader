@@ -8,7 +8,7 @@ Every strategy = **a hypothesis about why prices are not random** + proof it is
 |---|---|---|---|
 | 0 | Foundations | Simple vs log returns, compounding, volatility, drawdown, fat tails, market mechanics (spread, slippage, fees) | `notebooks/01_returns_and_volatility.ipynb` |
 | 1 | Statistics for markets | Hypothesis tests, t-stats, OLS (alpha/beta), stationarity (ADF), autocorrelation | `notebooks/02_stats_toolkit.ipynb` |
-| 2 | Strategy archetypes | Momentum, mean reversion (z-score, OU process), pairs/cointegration, factors, volatility (GARCH) | `03`–`06` notebooks |
+| 2 | Strategy archetypes | Momentum, mean reversion (z-score, OU process), pairs/cointegration, factors, volatility (GARCH) | `notebooks/03_momentum.ipynb`, then `04`–`06` |
 | 3 | Backtesting correctly | Look-ahead & survivorship bias, walk-forward, costs, Sharpe/Sortino/drawdown, Deflated Sharpe | Our own backtester in `src/` |
 | 4 | Risk & portfolio | Vol targeting, Kelly, diversification, mean-variance, VaR/CVaR | Portfolio module |
 | 5 | Our strategy | Hypothesis -> signal -> backtest -> robustness -> paper trade | Strategy + report |
